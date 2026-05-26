@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogos Internos IFAL 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="barra-topo">
+  <span>IFAL – Instituto Federal de Alagoas</span>
+</div>
+
+<div class="cabecalho-wrap">
+  <header>
+    <div class="logo">
+      <div class="logo-sigla">IF</div>
+      <div class="logo-nome">
+        <h1>Jogos Internos IFAL</h1>
+      </div>
+    </div>
+  </header>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="ativo" onclick="return mostrarPagina('home', this)">Inicio</a>
+    <a href="#" onclick="return mostrarPagina('programacao', this)">Programacao</a>
+    <a href="#" onclick="return mostrarPagina('modalidades', this)">Modalidades</a>
+    <a href="#" onclick="return mostrarPagina('equipes', this)">Equipes</a>
+    <a href="#" onclick="return mostrarPagina('galeria', this)">Galeria</a>
+    <a href="#" onclick="return mostrarPagina('historico', this)">Historico</a>
+    <a href="#" onclick="return mostrarPagina('contato', this)">Contato</a>
+  </div>
+</nav>
+<div id="home" class="pagina ativa">
+
+  <img src="image6.png" alt="Quadra Poliesportiva do IFAL" class="hero-img" />
+
+  <div class="hero">
+    <div class="hero-inner">
+      <h2>Jogos Internos IFAL 2026</h2>
+      <p>A maior competicao esportiva interna do IFAL reune turmas de todos os cursos em disputas de oito modalidades esportivas.</p>
+      <div class="hero-numeros">
+        <div class="item"><strong>13 a 16 Maio</strong><small>Periodo</small></div>
+        <div class="item"><strong>6</strong><small>Modalidades</small></div>
+        <div class="item"><strong>12</strong><small>Equipes</small></div>
+        <div class="item"><strong>8h - 17h</strong><small>Horario</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="conteudo">
+
+
+    <p class="titulo-secao">Destaques 2026</p>
+    <div class="cards">
+      <div class="card">
+        <div class="rotulo">Novidade</div>
+        <div class="valor">Tênis de mesa</div>
+        <div class="descricao">Nova modalidade incluida em 2026</div>
+      </div>
+      <div class="card">
+        <div class="rotulo">Equipes inscritas</div>
+        <div class="valor">12</div>
+        <div class="descricao">Turmas do ensino medio</div>
+      </div>
+      <div class="card">
+        <div class="rotulo">Modalidades</div>
+        <div class="valor">6</div>
+        <div class="descricao">Futsal, volei, basquete e mais</div>
+      </div>
+      <div class="card">
+        <div class="rotulo">Premiacao</div>
+        <div class="valor">Medalhas</div>
+        <div class="descricao">Medalhas para os tres primeiros lugares</div>
+      </div>
+    </div>
+
+    <hr />
+
+    <p class="titulo-secao">Sobre os Jogos Internos</p>
+    <p class="texto-sobre">
+      Os Jogos Internos do IFAL sao uma tradicao do Instituto Federal de Alagoas que visa promover a integracao entre os estudantes, o espirito esportivo e a valorizacao da atividade fisica. O evento reune turmas de diferentes cursos e semestres em competicoes saudaveis e animadas, fortalecendo os lacos da comunidade escolar e estimulando valores como respeito, cooperacao e fair play.
+    </p>
+
+  </div>
+</div>
+
+
+<div id="programacao" class="pagina">
+  <div class="conteudo">
+    <p class="titulo-secao">Programacao dos Jogos</p>
+    <p style="font-size:14px; color:#666; margin-bottom:18px;">13 a 16 de maio de 2026 &middot; Das 8h as 17h</p>
+
+    <table class="tabela">
+      <thead>
+        <tr>
+          <th>Dia</th>
+          <th>Data</th>
+          <th>Horario</th>
+          <th>Modalidades</th>
+          <th>Local</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1 Dia</strong></td>
+          <td>13/05/2026 (Qua)</td>
+          <td>8h - 17h</td>
+          <td>
+            <span class="tag-esporte">Futsal</span>
+          </td>
+          <td>Quadra Poliesportiva</td>
+        </tr>
+        <tr>
+          <td><strong>2 Dia</strong></td>
+          <td>14/05/2026 (Qui)</td>
+          <td>8h - 17h</td>
+          <td>
+            <span class="tag-esporte">Futsal</span>
+            <span class="tag-esporte">Handebol</span>
+          </td>
+          <td>Quadra Poliesportiva</td>
+        </tr>
+        <tr>
+          <td><strong>3 Dia</strong></td>
+          <td>15/05/2026 (Sex)</td>
+          <td>8h - 17h</td>
+          <td>
+            <span class="tag-esporte">Basquete</span>
+            <span class="tag-esporte">Tênis de mesa</span>
+            <span class="tag-esporte">Xadrez</span>
+            <span class="tag-esporte">Vôlei</span>
+          </td>
+          <td>Quadra Poliesportiva</td>
+        </tr>
+        <tr>
+          <td><strong>4 Dia</strong></td>
+          <td>16/05/2026 (Sáb)</td>
+          <td>8h - 17h</td>
+          <td>
+            <span class="tag-esporte">Vôlei</span>
+          </td>
+          <td>Quadra Poliesportiva</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<div id="modalidades" class="pagina">
+  <div class="conteudo">
+    <p class="titulo-secao">Modalidades Esportivas</p>
+    <div class="modalidades-grid">
+      <div class="modalidade-card">
+        <h3>Futsal</h3>
+        <p>Versao indoor do futebol disputada em quadra com cinco jogadores. Dinamico e emocionante, e a modalidade mais aguardada do evento.</p>
+      </div>
+      <div class="modalidade-card">
+        <h3>Vôlei</h3>
+        <p>Esporte coletivo onde duas equipes de seis jogadores se enfrentam separadas por uma rede, com o objetivo de fazer a bola tocar o chao adversario.</p>
+      </div>
+      <div class="modalidade-card">
+        <h3>Basquete</h3>
+        <p>Jogo de equipe em que dois times tentam marcar pontos arremessando a bola na cesta adversaria. Requer habilidade, velocidade e estrategia.</p>
+      </div>
+      <div class="modalidade-card">
+        <h3>Handebol</h3>
+        <p>Esporte coletivo em que as equipes tentam lancar a bola a mao na meta adversaria. Combina velocidade, forca e trabalho em equipe.</p>
+      </div>
+      <div class="modalidade-card">
+        <h3>Xadrez</h3>
+        <p>Jogo de estrategia milenar disputado em tabuleiro. Exige concentracao, planejamento e raciocinio logico para derrotar o adversario.</p>
+      </div>
+      <div class="modalidade-card">
+        <h3>Tênis de Mesa</h3>
+        <p>Modalidade disputada em mesa com raquetes e bolinha leve. Exige reflexo rapido, precisao e controle dos movimentos.</p>
+      </div>
+      </div>
+  </div>
+</div>
+
+
+<div id="equipes" class="pagina">
+  <div class="conteudo">
+    <p class="titulo-secao">Equipes Participantes</p>
+
+    <div class="equipes-grid">
+      <div class="equipe-card">
+        <img src="image3.png" alt="Turma 911" />
+        <div class="num">911</div>
+        <div class="nome">Turma 911</div>
+      </div>
+      <div class="equipe-card">
+        <img src="image7.png" alt="Turma 921" />
+        <div class="num">921</div>
+        <div class="nome">Turma 921</div>
+      </div>
+      <div class="equipe-card">
+        <img src="image2.png" alt="Turma 912" />
+        <div class="num">912</div>
+        <div class="nome">Turma 912</div>
+      </div>
+      <div class="equipe-card">
+        <img src="image1.png" alt="Turma 922" />
+        <div class="num">922</div>
+        <div class="nome">Turma 922</div>
+      </div>
+      <div class="equipe-card">
+        <img src="image4.png" alt="Turma 913" />
+        <div class="num">913</div>
+        <div class="nome">Turma 913</div>
+      </div>
+      <div class="equipe-card">
+        <img src="image5.png" alt="Turma 923" />
+        <div class="num">923</div>
+        <div class="nome">Turma 923</div>
+      </div>
+      <div class="equipe-card">
+        <img src="equipe411.jpg" alt="Turma 411" />
+        <div class="num">422</div>
+        <div class="nome">Turma 422</div>
+      </div>
+      <div class="equipe-card">
+        <img src="equipe421.jpg" alt="Turma 421" />
+        <div class="num">412</div>
+        <div class="nome">Turma 412</div>
+      </div>
+      <div class="equipe-card">
+        <img src="equipe412.jpg" alt="Turma 412" />
+        <div class="num">521</div>
+        <div class="nome">Turma 521</div>
+      </div>
+      <div class="equipe-card">
+        <img src="equipe422.jpg" alt="Turma 422" />
+        <div class="num">411</div>
+        <div class="nome">Turma 411</div>
+      </div>
+      <div class="equipe-card">
+        <img src="equipe413.jpg" alt="Turma 413" />
+        <div class="num">423</div>
+        <div class="nome">Turma 423</div>
+      </div>
+      <div class="equipe-card">
+        <img src="equipe423.jpg" alt="Turma 423" />
+        <div class="num">413</div>
+        <div class="nome">Turma 413</div>
+      </div>
+    </div>
+
+   
+  </div>
+</div>
+
+
+<div id="galeria" class="pagina">
+  <div class="conteudo">
+    <p class="titulo-secao">Galeria de Fotos</p>
+    <p style="font-size:14px; color:#666; margin-bottom:18px;">Registros das instalacoes e edicoes anteriores dos jogos</p>
+
+    <div class="galeria-grid">
+      <div class="galeria-item">
+        <img src="image6.png" alt="Quadra Poliesportiva do IFAL" />
+        <div class="legenda">Quadra Poliesportiva do IFAL</div>
+      </div>
+      <div class="galeria-item">
+        <img src="image5.png" alt="Turma Pavao Verde Java" />
+        <div class="legenda">Escudo Turma 923 – Pavao Verde Java</div>
+      </div>
+      <div class="galeria-item">
+        <img src="image7.png" alt="Mascote Turma 921" />
+        <div class="legenda">Mascote da Turma 921 – Fenix</div>
+      </div>
+      <div class="galeria-item">
+        <img src="image3.png" alt="Logo Turma 911" />
+        <div class="legenda">Logo da Turma 911 – Turma de Informatica</div>
+      </div>
+      <div class="galeria-item">
+        <img src="image4.png" alt="Logo Turma 913" />
+        <div class="legenda">Logo da Turma 913 – Terceiräo</div>
+      </div>
+      <div class="galeria-item">
+        <img src="image2.png" alt="Logo Turma 912" />
+        <div class="legenda">Logo da Turma 912 – Aguia</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="historico" class="pagina">
+  <div class="conteudo">
+    <p class="titulo-secao">Historico dos Jogos Internos</p>
+    <p style="font-size:14px; color:#666; margin-bottom:20px;">Campeoes e destaques das edicoes anteriores</p>
+
+    <div class="historico-grid">
+      <div class="historico-card">
+        <div class="ano">Edicao 2025 — Futsal</div>
+        <h3>Campeao: Turma 413</h3>
+        <p>A turma 413 dominou a competicao de futsal e conquistou o trofeu com campanha invicta ao longo do torneio.</p>
+        <div class="posicao">1 lugar — Turma 413</div>
+        <div class="posicao">2 lugar — Turma 911</div>
+        <div class="posicao">3 lugar — Turma 421</div>
+      </div>
+      <div class="historico-card">
+        <div class="ano">Edicao 2025 — Volei</div>
+        <h3>Campeao: Turma 912</h3>
+        <p>A turma 912 levou o titulo de volei em uma final disputada e emocionante contra a turma 413, definida no set decisivo.</p>
+        <div class="posicao">1 lugar — Turma 912</div>
+        <div class="posicao">2 lugar — Turma 413</div>
+        <div class="posicao">3 lugar — Turma 923</div>
+      </div>
+      <div class="historico-card">
+        <div class="ano">Edicoes Anteriores</div>
+        <h3>Destaques Historicos</h3>
+        <p>Os Jogos Internos do IFAL tem longa tradicao de promover a integracao entre os estudantes, com competicoes cada vez mais acirradas ao longo dos anos.</p>
+        <div class="posicao" style="color:#999; margin-top:10px; font-size:12px;">Consulte a coordenacao para o historico completo.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="contato" class="pagina">
+  <div class="conteudo">
+    <p class="titulo-secao">Contato</p>
+    <p style="font-size:14px; color:#666; margin-bottom:24px;">Entre em contato com a organizacao dos Jogos Internos IFAL 2026</p>
+
+    <div class="contato-wrap">
+
+      <div class="contato-info">
+        <div class="info-item">
+     
+          <div>
+            <strong>Endereco</strong>
+            <p>Rodovia estadual AL-110, 359, bairro Deputado Nezinho, Arapiraca-AL. 57.317-291</p>
+          </div>
+        </div>
+        <div class="info-item">
+     
+          <div>
+            <strong>Telefone</strong>
+            <p>(82) 4002-8922</p>
+          </div>
+        </div>
+        <div class="info-item">
+     
+          <div>
+            <strong>E-mail</strong>
+            <p>jogosinternos@arapiraca.ifal.edu.br</p>
+          </div>
+        </div>
+        <div class="info-item">
+     
+          <div>
+            <strong>Atendimento</strong>
+            <p>Segunda a Sexta, das 8h as 17h</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contato-form" onsubmit="enviarFormulario(event)" novalidate>
+        <div class="form-grupo">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" placeholder="Seu nome" required />
+        </div>
+        <div class="form-grupo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" required />
+        </div>
+        <div class="form-grupo">
+          <label for="turma">Turma</label>
+          <select id="turma">
+            <option value="">Selecione sua turma</option>
+            <option>Turma 911</option>
+            <option>Turma 912</option>
+            <option>Turma 913</option>
+            <option>Turma 921</option>
+            <option>Turma 922</option>
+            <option>Turma 923</option>
+            <option>Turma 411</option>
+            <option>Turma 412</option>
+            <option>Turma 413</option>
+            <option>Turma 421</option>
+            <option>Turma 422</option>
+            <option>Turma 423</option>
+            <option>Outra</option>
+          </select>
+        </div>
+        <div class="form-grupo">
+          <label for="assunto">Assunto</label>
+          <input type="text" id="assunto" placeholder="Ex: Inscricao, duvida sobre modalidade..." required />
+        </div>
+        <div class="form-grupo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+        </div>
+        <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+        <div id="form-sucesso" class="form-sucesso" style="display:none;">
+          Mensagem enviada com sucesso! Entraremos em contato em breve.
+        </div>
+      </form>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="rodape-inner">
+    <div class="col">
+      <h4>Instituicao</h4>
+      <p>Instituto Federal de Educacao,<br>Ciencia e Tecnologia de Alagoas</p>
+      <p style="margin-top:4px;">IFAL – Campus Arapiraca</p>
+    </div>
+    <div class="col">
+      <h4>Desenvolvedores</h4>
+      <p>Marcos Antonio</p>
+      <p>Keysson Ruan</p>
+      <p>Isaac Gabriel</p>
+    </div>
+   
+    <div class="col">
+      <h4>Navegacao</h4>
+      <a href="#" onclick="return mostrarPagina('home', null)">Inicio</a>
+      <a href="#" onclick="return mostrarPagina('programacao', null)">Programacao</a>
+      <a href="#" onclick="return mostrarPagina('modalidades', null)">Modalidades</a>
+      <a href="#" onclick="return mostrarPagina('contato', null)">Contato</a>
+    </div>
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
